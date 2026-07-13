@@ -1,0 +1,30 @@
+title:	Paragraphs and Breaks
+latexconfig:	article
+
+# Paragraphs #
+
+This is a paragraph.
+
+This is another paragraph.
+
+# Line Break with Two Spaces #
+
+First line with two spaces··  
+Second line
+
+# Shift+Enter Break #
+
+First line
+Second line
+
+# Strict Line Breaks Mode #
+
+line one
+line two
+
+line three··  
+line four
+
+line five
+
+line six

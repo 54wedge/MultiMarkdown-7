@@ -1,0 +1,34 @@
+title:	Internal Links
+latexconfig:	article
+
+# Wikilink #
+
+Basic wikilink: [[Three laws of motion]].
+
+Wikilink with extension: [[Three laws of motion.md]].
+
+# Heading Links #
+
+Link to heading in same note: [[#Wikilink]].
+
+Link to heading in another note: [[Other Note#Heading]].
+
+Link to subheading: [[Note#Section#Subsection]].
+
+# Block Links #
+
+Link to block: [[Note#^37066d]].
+
+Human readable block id: [[Note#^quote-of-the-day]].
+
+# Display Text #
+
+Wikilink with custom text: [[Three laws of motion|The 3 Laws]].
+
+Wikilink with heading and custom text: [[Note#Details|Section Name]].
+
+# Standard Markdown Links #
+
+Markdown format: [Three laws of motion](Three%20laws%20of%20motion.md).
+
+Markdown with heading: [Section](Note.md#Details).

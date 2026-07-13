@@ -1,0 +1,38 @@
+title:	Horizontal Rules
+latexconfig:	article
+
+# Three Asterisks #
+
+***
+
+# Four Asterisks #
+
+****
+
+# Asterisks with Spaces #
+
+* * *
+
+# Three Hyphens #
+
+---
+
+# Four Hyphens #
+
+----
+
+# Hyphens with Spaces #
+
+- - -
+
+# Three Underscores #
+
+___
+
+# Four Underscores #
+
+____
+
+# Underscores with Spaces #
+
+_ _ _

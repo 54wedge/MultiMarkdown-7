@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+	<meta charset="utf-8"/>
+	<title>Code</title>
+</head>
+<body>
+
+<h1 id="inline-code">Inline Code</h1>
+
+<p>Text inside <code>backticks</code> on a line will be formatted like code.</p>
+
+<p>Inline code with a backtick <code>`</code> inside.</p>
+
+<h1 id="fenced-code-block">Fenced Code Block</h1>
+
+<pre><code>cd ~/Desktop
+</code></pre>
+
+<h1 id="fenced-with-tildes">Fenced with Tildes</h1>
+
+<pre><code>cd ~/Desktop
+</code></pre>
+
+<h1 id="indented-code-block">Indented Code Block</h1>
+
+<pre><code>cd ~/Desktop
+</code></pre>
+
+<h1 id="syntax-highlighting">Syntax Highlighting</h1>
+
+<pre><code class="js">function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+</code></pre>
+
+<h1 id="nested-code-blocks">Nested Code Blocks</h1>
+
+<pre><code>Here's how to create a code block:
+```js
+console.log("Hello world")
+```
+</code></pre>
+
+<h1 id="mixed-fence-types">Mixed Fence Types</h1>
+
+<pre><code>```dataviewjs
+dv.paragraph(`
+~~~mermaid
+graph TD
+    A --> B
+~~~
+`)
+```
+</code></pre>
+
+</body>
+</html>

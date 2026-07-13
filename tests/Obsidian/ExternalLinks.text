@@ -1,0 +1,18 @@
+title:	External Links
+latexconfig:	article
+
+# Standard External Link #
+
+[Obsidian Help](https://help.obsidian.md)
+
+# Obsidian URI #
+
+[Note](obsidian://open?vault=MainVault&file=Note.md)
+
+# Escape Spaces with Percent #
+
+[My Note](obsidian://open?vault=MainVault&file=My%20Note.md)
+
+# Escape Spaces with Angle Brackets #
+
+[My Note](<obsidian://open?vault=MainVault&file=My Note.md>)

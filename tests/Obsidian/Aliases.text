@@ -1,0 +1,21 @@
+title:	Aliases
+latexconfig:	article
+
+# Alias Definition in YAML #
+
+---
+aliases:
+  - Doggo
+  - Woofer
+  - Yapper
+---
+
+# Dog
+
+# Link using alias #
+
+[[AI|Artificial Intelligence]]
+
+# Alias in suggestion #
+
+[[Artificial Intelligence|AI]]

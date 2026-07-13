@@ -1,0 +1,42 @@
+title:	Embed Files
+latexconfig:	article
+
+# Embed Note #
+
+![[Internal Links]]
+
+![[Internal Links#Heading Links]]
+
+![[Internal Links#^37066d]]
+
+# Embed Image #
+
+![[Engelbart.jpg]]
+
+![[Engelbart.jpg|100x145]]
+
+![[Engelbart.jpg|100]]
+
+# Embed Audio #
+
+![[Excerpt from Mother of All Demos (1968).ogg]]
+
+# Embed PDF #
+
+![[Document.pdf]]
+
+![[Document.pdf#page=3]]
+
+![[Document.pdf#height=400]]
+
+# Embed Canvas #
+
+![[My canvas.canvas]]
+
+# Embed List #
+
+![[My note#^my-list-id]]
+
+# External Image with Sizing #
+
+![250](https://example.com/image.jpg)

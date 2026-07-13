@@ -1,0 +1,23 @@
+title:	Blockquotes
+latexconfig:	article
+
+# Basic Quote #
+
+> Human beings face ever more complex and urgent problems.
+
+# Quote with Attribution #
+
+> Human beings face ever more complex and urgent problems.
+\- Doug Engelbart, 1961
+
+# Nested Quotes #
+
+> Level 1
+>> Level 2
+>>> Level 3
+
+# Multi-paragraph Quote #
+
+> First paragraph.
+>
+> Second paragraph.

@@ -1,0 +1,26 @@
+title:	Images
+latexconfig:	article
+
+# Internal Image #
+
+![[Engelbart.jpg]]
+
+# Image with both dimensions #
+
+![[Engelbart.jpg|100x145]]
+
+# Image with width only #
+
+![[Engelbart.jpg|100]]
+
+# External Image Markdown #
+
+![Engelbart](https://history-computer.com/ModernComputer/Basis/images/Engelbart.jpg)
+
+# External Image with sizing via markdown #
+
+![100x145](https://example.com/image.jpg)
+
+# External Image width only #
+
+![100](https://example.com/image.jpg)

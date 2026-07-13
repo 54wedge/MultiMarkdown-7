@@ -1,0 +1,56 @@
+title:	Code
+latexconfig:	article
+
+# Inline Code #
+
+Text inside `backticks` on a line will be formatted like code.
+
+Inline code with a backtick `` ` `` inside.
+
+# Fenced Code Block #
+
+```
+cd ~/Desktop
+```
+
+# Fenced with Tildes #
+
+~~~
+cd ~/Desktop
+~~~
+
+# Indented Code Block #
+
+    cd ~/Desktop
+
+# Syntax Highlighting #
+
+```js
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
+
+# Nested Code Blocks #
+
+````md
+Here's how to create a code block:
+```js
+console.log("Hello world")
+```
+````
+
+# Mixed Fence Types #
+
+````md
+```dataviewjs
+dv.paragraph(`
+~~~mermaid
+graph TD
+    A --> B
+~~~
+`)
+```
+````

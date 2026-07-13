@@ -1,0 +1,22 @@
+title:	Escaping
+latexconfig:	article
+
+# Escaping Special Characters #
+
+\*This text will not be italicized\*.
+
+# Numbered List Escape #
+
+1\. This won't be a list item.
+
+# Other Escapes #
+
+\# Not a heading
+
+\_Not italic\_
+
+\`Not code\`
+
+\| Not a table pipe
+
+\~Not strikethrough\~

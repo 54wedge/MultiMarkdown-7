@@ -1,0 +1,40 @@
+title:	Text Formatting
+latexconfig:	article
+
+# Bold #
+
+**Bold text**
+
+__Bold text with underscores__
+
+# Italic #
+
+*Italic text*
+
+_Italic text with underscores_
+
+# Bold and Italic #
+
+***Bold and italic***
+
+___Bold and italic with underscores___
+
+**Bold text and _nested italic_ text**
+
+# Strikethrough #
+
+~~Striked out text~~
+
+# Highlight #
+
+==Highlighted text==
+
+# Comments #
+
+This is an %%inline%% comment.
+
+%%
+This is a block comment.
+
+Block comments can span multiple lines.
+%%

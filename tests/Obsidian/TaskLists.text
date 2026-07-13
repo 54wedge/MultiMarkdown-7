@@ -1,0 +1,16 @@
+title:	Task Lists
+latexconfig:	article
+
+- [x] This is a completed task.
+- [ ] This is an incomplete task.
+
+- [ ] Task item 1
+	- [ ] Subtask 1
+- [ ] Task item 2
+	- [x] Subtask completed
+
+Mixed with regular list items:
+
+- Regular item
+- [ ] Task item
+- Another regular item
