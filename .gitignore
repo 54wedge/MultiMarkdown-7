@@ -43,3 +43,14 @@ src/_generate_test_reference
 
 docs/dev.html
 docs/user.html
+
+.vscode/
+.xmake/
+.cache/
+buildx/
+MMD7
+src/mmd_line_scanner.c
+src/mmd_token_scanner.c
+
+// run xmake project -k compile_commands
+compile_commands.json
