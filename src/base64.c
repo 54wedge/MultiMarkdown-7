@@ -1,5 +1,3 @@
-/* This is a public domain base64 implementation written by WEI Zhicheng. */
-
 // From https://github.com/zhicheng/base64
 
 #include "base64.h"

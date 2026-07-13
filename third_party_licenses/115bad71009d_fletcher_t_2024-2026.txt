@@ -1,0 +1,94 @@
+License: fletcher_t_2024-2026
+ID: 115bad71009d
+Applies to 67 file(s):
+  src/_generate_test_emph.c
+  src/_generate_test_reference.c
+  src/_generate_test_structure.c
+  src/aho-corasick.c
+  src/aho-corasick.h
+  src/criticmarkup.c
+  src/criticmarkup.h
+  src/export/assets.c
+  src/export/assets.h
+  src/export/ast.c
+  src/export/ast.h
+  src/export/dc.c
+  src/export/dc.h
+  src/export/docx.c
+  src/export/docx.h
+  src/export/epub.c
+  src/export/epub.h
+  src/export/export_core.c
+  src/export/export_core.h
+  src/export/html.c
+  src/export/html.h
+  src/export/latex.c
+  src/export/latex.h
+  src/export/outline.c
+  src/export/outline.h
+  src/export/textbundle.c
+  src/export/textbundle.h
+  src/export/write_ctx.c
+  src/export/write_ctx.h
+  src/il8n.h
+  src/import/html.c
+  src/import/html.h
+  src/import/outline.c
+  src/import/outline.h
+  src/main.c
+  src/mmd_core.c
+  src/mmd_core.h
+  src/mmd_line_scanner.c
+  src/mmd_line_scanner.h
+  src/mmd_line_scanner.re
+  src/mmd_node.c
+  src/mmd_node.h
+  src/mmd_node_pool.c
+  src/mmd_node_pool.h
+  src/mmd_parser_hand_2.c
+  src/mmd_parser_hand_2.h
+  src/mmd_scanner.c
+  src/mmd_scanner.h
+  src/mmd_span_parser.c
+  src/mmd_span_parser.h
+  src/mmd_token_scanner.c
+  src/mmd_token_scanner.h
+  src/mmd_token_scanner.re
+  src/mmd_tokenizer.c
+  src/mmd_tokenizer.h
+  src/mmd_utilities.c
+  src/mmd_utilities.h
+  src/read_ctx.c
+  src/read_ctx.h
+  src/text_buffer.c
+  src/text_buffer.h
+  src/toc_node.c
+  src/toc_node.h
+  src/transclude.c
+  src/transclude.h
+  src/zip.c
+  src/zip.h
+
+============================================================
+
+MIT License
+
+Copyright (c) 2024-2026 Fletcher T. Penney
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

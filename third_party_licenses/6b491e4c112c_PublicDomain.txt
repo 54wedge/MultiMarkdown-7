@@ -1,0 +1,8 @@
+License: PublicDomain
+ID: 6b491e4c112c
+Applies to 1 file(s):
+  src/base64.c
+
+============================================================
+
+This is a public domain base64 implementation written by WEI Zhicheng.
