@@ -1,6 +1,8 @@
 #ifndef TEXT_BUFFER_LIBMULTIMARKDOWN7_H
 #define TEXT_BUFFER_LIBMULTIMARKDOWN7_H
 
+#include <stddef.h>
+#include <stdio.h>
 
 typedef struct {
 	char 	*	text;

@@ -2,6 +2,9 @@
 #define MMD_SPAN_PARSER_LIBMULTIMARKDOWN7_H
 
 #include <stdbool.h>
+#include "libMultiMarkdown7.h"
+#include "mmd_node_pool.h"
+#include "read_ctx.h"
 
 enum pairing_rules {
 	PAIR_SKIP_IDENTICAL_TOKENS =		1 << 0,

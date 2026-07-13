@@ -1,6 +1,11 @@
 #ifndef EXPORT_CORE_LIBMULTIMARKDOWN7_H
 #define EXPORT_CORE_LIBMULTIMARKDOWN7_H
 
+#include "libMultiMarkdown7.h"
+#include "text_buffer.h"
+#include "read_ctx.h"
+#include "write_ctx.h"
+
 enum descent {
 	VERBATIM				= 0,
 	DESCEND_CHILD			= 1 << 0,

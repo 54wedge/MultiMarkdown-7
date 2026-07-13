@@ -1,6 +1,12 @@
 #ifndef MMD_TOKEN_SCANNER_LIBMULTIMARKDOWN7_H
 #define MMD_TOKEN_SCANNER_LIBMULTIMARKDOWN7_H
 
+#include "mmd_scanner.h"
+#include <stddef.h>
+#include <stdint.h>
+#include "read_ctx.h"
+
+
 enum table_alignment {
 	ALIGN_LEFT		= 1 << 0,
 	ALIGN_RIGHT		= 1 << 1,

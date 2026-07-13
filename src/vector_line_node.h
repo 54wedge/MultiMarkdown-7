@@ -1,6 +1,7 @@
 #ifndef VECTOR_LINE_NODE_LIBMULTIMARKDOWN7_H
 #define VECTOR_LINE_NODE_LIBMULTIMARKDOWN7_H
 
+#include "libMultiMarkdown7.h"
 
 #if (defined(__WIN32) || defined(__WIN32__) || defined(_MSC_VER))
 #else

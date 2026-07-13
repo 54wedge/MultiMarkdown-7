@@ -1,6 +1,10 @@
 #ifndef MMD_UTILITIES_LIBMULTIMARKDOWN7_H
 #define MMD_UTILITIES_LIBMULTIMARKDOWN7_H
 
+#include <stddef.h>
+#include <stdint.h>
+#include "libMultiMarkdown7.h"
+
 int table_has_caption(mmd_node * t);
 char * table_label(mmd_node * t, const char * text);
 

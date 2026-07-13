@@ -5,6 +5,7 @@
 #include "uthash.h"
 
 #include "stack.h"
+#include "libMultiMarkdown7.h"
 
 
 /// Extracted headers

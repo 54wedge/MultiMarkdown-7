@@ -1,6 +1,7 @@
 #ifndef MMD_SCANNER_LIBMULTIMARKDOWN7_H
 #define MMD_SCANNER_LIBMULTIMARKDOWN7_H
 
+#include <stddef.h>
 
 /// Re2c scanner data -- this structure is used by the re2c
 /// scanner to track progress and offsets within the source

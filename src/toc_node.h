@@ -1,6 +1,7 @@
 #ifndef TOC_NODE_LIBMULTIMARKDOWN7_H
 #define TOC_NODE_LIBMULTIMARKDOWN7_H
 
+#include "libMultiMarkdown7.h"
 #include "text_buffer.h"
 
 toc_node * mmd_toc_buffer(text_buffer * buffer, uint32_t options);

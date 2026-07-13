@@ -1,6 +1,9 @@
 #ifndef AHO_CORASICK_H
 #define AHO_CORASICK_H
 
+#include <stddef.h>
+#include <stdio.h>
+#include <stdbool.h>
 
 /// Search results are returned in the form of a
 /// linked list of matches

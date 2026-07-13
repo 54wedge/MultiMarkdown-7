@@ -1,6 +1,8 @@
 #ifndef MMD_TOKENIZER_LIBMULTIMARKDOWN7_H
 #define MMD_TOKENIZER_LIBMULTIMARKDOWN7_H
 
+#include "libMultiMarkdown7.h"
+#include "mmd_node_pool.h"
 
 typedef struct mmd_tokenizer mmd_tokenizer;
 

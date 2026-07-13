@@ -1,6 +1,8 @@
 #ifndef OUTLINE_IMPORT_LIBMULTIMARKDOWN7_H
 #define OUTLINE_IMPORT_LIBMULTIMARKDOWN7_H
 
+#include "text_buffer.h"
+
 enum outline_type {
 	OUTLINE_OPML,
 	OUTLINE_ITMZ,

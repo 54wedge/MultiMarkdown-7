@@ -2,7 +2,8 @@
 #define WRITE_CTX_LIBMULTIMARKDOWN7_H
 
 #include <stdbool.h>
-
+#include "libMultiMarkdown7.h"
+#include "text_buffer.h"
 
 /// Context information for parsing process
 struct write_ctx {
