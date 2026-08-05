@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-MMD = ROOT / "multimarkdown"
+MMD = ROOT / "MMD7"
 SCRIPT = ROOT / "tests" / "MMDTest.sh"
 
 REGRESSION = [
