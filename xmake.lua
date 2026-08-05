@@ -23,7 +23,7 @@ end
 
 set_languages("c17", "c++17")
 add_cxflags("-g")
-add_cxflags("-Wall", "-Wformat", "-Wextra", "-Wpedantic")
+add_cxflags("-Wall", "-Wformat", "-Wextra", "-Wpedantic", "-Wno-unused")
 
 -- Project metadata (change here when upstream updates)
 local MMD_NAME    = "libMultiMarkdown7"
@@ -72,7 +72,7 @@ target("MultiMarkdown7")
     add_files("./src/export/*.c")
     add_files("./src/import/*.c")
     add_includedirs("src", "src/export", "src/import", "$(builddir)")
-    add_cxflags("-Werror", "-Wno-implicit-fallthrough", "-Wno-unknown-warning-option", "-Wno-unused-function")
+    add_cxflags("-Werror", "-Wno-implicit-fallthrough", "-Wno-unknown-warning-option")
     add_links("curl")
 
 target("MMD7")
@@ -86,3 +86,5 @@ target("MMD7")
     if is_plat("windows") then
         add_files("src/getopt.c")
     end
+
+    add_cxflags("-Wno-sign-compare")
